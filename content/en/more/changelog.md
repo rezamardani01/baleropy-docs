@@ -5,6 +5,10 @@ lead: The list of changes in every baleropy release.
 
 Primary source: [CHANGELOG.md](https://github.com/rezamardani01/Baleropy/blob/main/CHANGELOG.md) in the repository.
 
+## 0.3.5
+
+- Fix `skip_updates=True` hanging forever: Bale keeps returning fresh updates, so skipping now stops at the first partial page and is capped at 100 rounds.
+
 ## 0.3.4
 
 - Stop polling cleanly on Ctrl+C and wait for cancelled tasks to finish cleanup.

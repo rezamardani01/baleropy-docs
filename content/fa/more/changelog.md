@@ -5,6 +5,10 @@ lead: فهرست تغییرات هر نسخه‌ی baleropy.
 
 منبع اصلی: [CHANGELOG.md](https://github.com/rezamardani01/Baleropy/blob/main/CHANGELOG.md) در مخزن.
 
+## 0.3.5
+
+- رفع گیر کردن همیشگی `skip_updates=True`؛ بله هر بار آپدیت جدید برمی‌گرداند، پس رد کردن آپدیت‌ها حالا با اولین دستهٔ ناقص تمام می‌شود و حداکثر ۱۰۰ دور می‌چرخد.
+
 ## 0.3.4
 
 - توقف تمیز polling با `Ctrl+C`؛ taskهای در حال لغو کامل جمع می‌شوند.
