@@ -5,6 +5,12 @@ lead: The list of changes in every baleropy release.
 
 Primary source: [CHANGELOG.md](https://github.com/rezamardani01/Baleropy/blob/main/CHANGELOG.md) in the repository.
 
+## 0.3.6
+
+- `run_polling` / `start_polling` accept a plain token string.
+- Add `@dp.on_connect` and `@dp.on_disconnect` callbacks.
+- Polling retries when the network is down at startup and survives unexpected API or decode errors from `getUpdates`.
+
 ## 0.3.5
 
 - Fix `skip_updates=True` hanging forever: Bale keeps returning fresh updates, so skipping now stops at the first partial page and is capped at 100 rounds.
